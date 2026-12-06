@@ -1,0 +1,343 @@
+{
+  "profile": {
+    "name": "Rajagopal Bhukya",
+    "firstName": "Rajagopal",
+    "lastName": "Bhukya",
+    "designation": [
+      "Java Full Stack Developer",
+      "React.js Developer",
+      "Software Developer",
+      "AI Tools & Integration Specialist"
+    ],
+    "tagline": "Building modern web applications with clean code, creative design, and intelligent technologies.",
+    "location": "Hyderabad, India",
+    "availability": "Open to Job Opportunities",
+    "profileImage": "/images/profile.png",
+    "resume": "/resume/rajagopal-resume.pdf"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a passionate Software Developer with a strong interest in Full Stack Development, modern web technologies, and AI-powered solutions. I have practical experience building responsive frontend applications, developing backend systems, integrating REST APIs, and working with relational databases. My technical experience includes Java, Spring Boot, React.js, JavaScript, TypeScript, and MySQL. I also explore AI-powered development tools to improve development workflows, accelerate application development, and build smarter digital experiences. I enjoy solving real-world problems through technology and continuously improving my development skills.",
+    "highlights": [
+      "Full Stack Web Application Development",
+      "Frontend Development with React.js",
+      "Backend Development with Java and Spring Boot",
+      "REST API Development and Integration",
+      "Database Design and Management",
+      "AI Tools and Workflow Integration",
+      "Responsive UI Development",
+      "Problem Solving and Continuous Learning"
+    ]
+  },
+  "professionalFocus": [
+    {
+      "title": "Java Full Stack Development",
+      "description": "Developing scalable web applications using Java, Spring Boot, React.js, and MySQL."
+    },
+    {
+      "title": "Frontend Development",
+      "description": "Building responsive, interactive, and user-friendly interfaces using React.js, JavaScript, TypeScript, HTML, and CSS."
+    },
+    {
+      "title": "Backend Development",
+      "description": "Creating REST APIs, implementing business logic, and managing database operations using Java and Spring Boot."
+    },
+    {
+      "title": "AI Tools & Integration",
+      "description": "Using modern AI development tools, prompt engineering, AI-assisted workflows, and AI service API integrations to improve application development."
+    },
+    {
+      "title": "Creative Web Experiences",
+      "description": "Exploring modern UI/UX, interactive animations, 3D web experiences, and visually engaging digital products."
+    }
+  ],
+  "skills": {
+    "frontend": [
+      {
+        "name": "HTML5",
+        "level": "Proficient"
+      },
+      {
+        "name": "CSS3",
+        "level": "Proficient"
+      },
+      {
+        "name": "JavaScript",
+        "level": "Intermediate"
+      },
+      {
+        "name": "TypeScript",
+        "level": "Intermediate"
+      },
+      {
+        "name": "React.js",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Redux",
+        "level": "Working Knowledge"
+      },
+      {
+        "name": "Bootstrap",
+        "level": "Proficient"
+      },
+      {
+        "name": "Responsive Design",
+        "level": "Proficient"
+      }
+    ],
+    "backend": [
+      {
+        "name": "Java",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Spring Boot",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Spring Framework",
+        "level": "Working Knowledge"
+      },
+      {
+        "name": "JDBC",
+        "level": "Working Knowledge"
+      },
+      {
+        "name": "Hibernate",
+        "level": "Basic"
+      },
+      {
+        "name": "JPA",
+        "level": "Basic"
+      },
+      {
+        "name": "REST API Development",
+        "level": "Intermediate"
+      },
+      {
+        "name": "JSON",
+        "level": "Proficient"
+      }
+    ],
+    "database": [
+      "MySQL",
+      "Supabase",
+      "DBMS",
+      "Database Normalization",
+      "SQL Queries",
+      "Database Relationships"
+    ],
+    "aiTools": [
+      {
+        "name": "ChatGPT",
+        "expertise": "AI-Assisted Development and Problem Solving"
+      },
+      {
+        "name": "Lovable AI",
+        "expertise": "AI-Powered Application Development"
+      },
+      {
+        "name": "Prompt Engineering",
+        "expertise": "Structured Prompts and AI Workflow Optimization"
+      },
+      {
+        "name": "AI API Integration",
+        "expertise": "Integrating AI Services into Web Applications"
+      },
+      {
+        "name": "AI-Assisted Coding",
+        "expertise": "Code Generation, Debugging, and Development Support"
+      }
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "Postman",
+      "VS Code",
+      "Eclipse IDE",
+      "npm"
+    ],
+    "developmentPractices": [
+      "Agile Methodology",
+      "Scrum",
+      "OOP Concepts",
+      "CRUD Operations",
+      "API Integration",
+      "Code Debugging",
+      "Codebase Analysis",
+      "Version Control"
+    ]
+  },
+  "experience": [
+    {
+      "company": "GoLive Games Pvt. Ltd.",
+      "role": "Associate Software Intern",
+      "employmentType": "Internship",
+      "startDate": "January 2024",
+      "endDate": "July 2024",
+      "location": "India",
+      "description": "Worked on game development activities, mobile application testing, and software project tasks.",
+      "responsibilities": [
+        "Participated in game development activities.",
+        "Worked on mobile application game testing.",
+        "Assisted with software functionality testing.",
+        "Collaborated on assigned development tasks.",
+        "Gained practical exposure to software development workflows."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "HRMS - Human Resource Management System",
+      "category": "Full Stack Development",
+      "description": "A full-stack Human Resource Management System designed to manage employee information and streamline HR-related operations.",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL",
+        "REST APIs",
+        "Hibernate",
+        "JPA"
+      ],
+      "features": [
+        "Employee Management",
+        "CRUD Operations",
+        "REST API Integration",
+        "Database Management",
+        "Frontend and Backend Integration"
+      ],
+      "github": "",
+      "liveDemo": "",
+      "image": "/images/projects/hrms.png"
+    },
+    {
+      "id": 2,
+      "name": "Box Cricket Booking System",
+      "category": "Web Application",
+      "description": "A responsive online box cricket booking application designed to simplify ground availability checking, slot booking, and booking management.",
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Vite",
+        "Supabase",
+        "JavaScript",
+        "CSS"
+      ],
+      "features": [
+        "User Authentication",
+        "Cricket Slot Booking",
+        "Real-Time Slot Availability",
+        "Booking Management",
+        "Admin Dashboard",
+        "Booking Cancellation"
+      ],
+      "github": "",
+      "liveDemo": "",
+      "image": "/images/projects/box-cricket.png"
+    },
+    {
+      "id": 3,
+      "name": "Audio Aura - E-Commerce Website",
+      "category": "Frontend Development",
+      "description": "A modern e-commerce frontend application focused on audio products, featuring product categories, product details, and shopping cart functionality.",
+      "technologies": [
+        "React.js",
+        "JavaScript",
+        "Redux",
+        "React Router",
+        "Bootstrap",
+        "CSS"
+      ],
+      "features": [
+        "Product Listing",
+        "Product Categories",
+        "Product Details",
+        "Shopping Cart",
+        "Redux State Management",
+        "Responsive User Interface"
+      ],
+      "github": "",
+      "liveDemo": "",
+      "image": "/images/projects/audio-aura.png"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science and Engineering",
+      "institution": "Krishna University College of Engineering & Technology",
+      "location": "Machilipatnam",
+      "startYear": "2018",
+      "endYear": "2022",
+      "grade": "7.04 CGPA"
+    },
+    {
+      "degree": "Intermediate",
+      "field": "MPC",
+      "institution": "Sri Srinivasa Junior College",
+      "location": "Vissannapeta",
+      "startYear": "2016",
+      "endYear": "2018",
+      "grade": "7.62 GPA"
+    },
+    {
+      "degree": "SSC",
+      "field": "Secondary School Education",
+      "institution": "ZP High School Cheemalapadu",
+      "startYear": "2015",
+      "endYear": "2016",
+      "grade": "6.5 CGPA"
+    }
+  ],
+  "services": [
+    {
+      "title": "Full Stack Web Development",
+      "description": "Developing complete web applications with modern frontend frameworks, backend technologies, and database integration."
+    },
+    {
+      "title": "Frontend Development",
+      "description": "Creating responsive, interactive, and visually appealing websites using React.js and modern frontend technologies."
+    },
+    {
+      "title": "Backend & API Development",
+      "description": "Building backend applications, REST APIs, business logic, and database integrations using Java and Spring Boot."
+    },
+    {
+      "title": "AI Tools & Integration",
+      "description": "Leveraging AI-powered development tools, prompt engineering, and AI service integrations to build smarter applications."
+    },
+    {
+      "title": "Database Development",
+      "description": "Designing database structures, implementing queries, and managing application data using MySQL and Supabase."
+    }
+  ],
+  "interests": [
+    "Artificial Intelligence Tools",
+    "AI-Assisted Development",
+    "Prompt Engineering",
+    "Modern Web Technologies",
+    "3D Interactive Websites",
+    "UI/UX Design",
+    "Creative Web Experiences",
+    "Software Innovation"
+  ],
+  "socialLinks": {
+    "github": "https://github.com/RajagopalBhukya",
+    "linkedin": "https://www.linkedin.com/in/rajagopal-bhukya-a37b66243",
+    "portfolio": "",
+    "email": "",
+    "phone": ""
+  },
+  "contact": {
+    "heading": "Let's Build Something Great Together",
+    "description": "I'm open to exciting opportunities, professional collaborations, and innovative development projects. Feel free to connect with me.",
+    "availability": "Open to Opportunities",
+    "email": "",
+    "phone": "+91 9381115918",
+    "location": "Hyderabad, India"
+  }
+}

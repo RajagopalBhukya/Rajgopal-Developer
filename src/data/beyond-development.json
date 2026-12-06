@@ -1,0 +1,637 @@
+{
+  "beyondDevelopment": {
+    "sectionId": "beyond-development",
+    "sectionTitle": "Beyond Development",
+    "sectionSubtitle": "Independent Works | Creative Labs | Remote Collaborations",
+    "eyebrow": "MORE THAN JUST DEVELOPMENT",
+    "hero": {
+      "heading": "BEYOND DEVELOPMENT",
+      "highlight": "Ideas Into Digital Experiences",
+      "description": "Exploring the intersection of technology, creativity, and AI-assisted development to build modern websites, intelligent business applications, immersive 3D experiences, and interactive digital products.",
+      "backgroundType": "cinematic",
+      "primaryCTA": {
+        "label": "Explore My Independent Works",
+        "action": "scroll-to-projects"
+      },
+      "secondaryCTA": {
+        "label": "Let's Collaborate",
+        "action": "scroll-to-contact"
+      }
+    },
+    "about": {
+      "title": "Independent Thinking. Creative Building.",
+      "description": "Beyond Development represents my independent projects, creative experiments, AI-assisted development workflows, remote work, and personal collaborations. I explore modern ways of creating digital solutions for businesses, startups, creators, and personal brands.",
+      "extendedDescription": "My development approach combines frontend and backend engineering with modern AI-powered tools to accelerate the complete development process, from initial concepts and UI design to application logic, API integrations, database implementation, testing, and deployment.",
+      "focusAreas": [
+        "Independent Software Development",
+        "AI-Assisted Full Stack Development",
+        "Creative Website Development",
+        "3D Cinematic Web Experiences",
+        "Motion Graphics and Scroll Animations",
+        "Interactive Digital Experiences",
+        "Business Websites and Personal Branding",
+        "Remote Projects and Collaborations"
+      ]
+    },
+    "developmentApproach": {
+      "title": "AI-Powered Development Workflow",
+      "description": "Combining human creativity, technical knowledge, and AI-powered development tools to build complete digital experiences.",
+      "approach": "AI-assisted development with human-directed planning, customization, implementation, testing, and refinement.",
+      "workflow": [
+        {
+          "step": 1,
+          "title": "Idea & Discovery",
+          "description": "Understanding business requirements, project objectives, target users, and desired outcomes."
+        },
+        {
+          "step": 2,
+          "title": "Planning & Architecture",
+          "description": "Creating project structure, feature requirements, UI concepts, application architecture, and development workflows."
+        },
+        {
+          "step": 3,
+          "title": "AI-Assisted Design",
+          "description": "Using AI tools and prompt engineering to explore layouts, generate design concepts, and accelerate creative production."
+        },
+        {
+          "step": 4,
+          "title": "Development & Integration",
+          "description": "Building responsive interfaces, application logic, backend systems, dashboards, APIs, and database integrations."
+        },
+        {
+          "step": 5,
+          "title": "Creative Enhancement",
+          "description": "Adding interactive experiences, motion graphics, 3D visuals, scrolling animations, and cinematic elements."
+        },
+        {
+          "step": 6,
+          "title": "Testing & Delivery",
+          "description": "Testing application functionality, refining responsiveness, optimizing performance, and preparing deployment."
+        }
+      ]
+    },
+    "specializations": [
+      {
+        "id": "business-websites",
+        "title": "Business Website Development",
+        "description": "Creating modern, responsive websites for businesses across different industries, including service providers, local businesses, startups, and digital brands.",
+        "services": [
+          "Business Websites",
+          "Corporate Websites",
+          "Restaurant Websites",
+          "Salon and Booking Websites",
+          "Service-Based Business Websites",
+          "Landing Pages",
+          "Custom Business Web Applications"
+        ],
+        "icon": "Globe",
+        "category": "Web Development"
+      },
+      {
+        "id": "personal-branding",
+        "title": "Personal Brand Websites",
+        "description": "Designing visually engaging digital identities and personal websites for professionals, creators, freelancers, entrepreneurs, and individuals.",
+        "services": [
+          "Personal Portfolio Websites",
+          "Professional Portfolio Design",
+          "Creator Websites",
+          "Personal Brand Landing Pages",
+          "Interactive Portfolio Experiences",
+          "Creative Profile Websites"
+        ],
+        "icon": "UserRound",
+        "category": "Brand Experience"
+      },
+      {
+        "id": "dashboards",
+        "title": "Dashboard Development",
+        "description": "Developing complete dashboard applications with interactive interfaces, data visualization, user management, and integrated backend functionality.",
+        "services": [
+          "Admin Dashboards",
+          "Business Management Dashboards",
+          "Analytics Dashboards",
+          "User Management Systems",
+          "Employee Management Dashboards",
+          "Role-Based Access Control",
+          "Data Management Interfaces"
+        ],
+        "icon": "LayoutDashboard",
+        "category": "Application Development"
+      },
+      {
+        "id": "crm",
+        "title": "CRM & Business Management Systems",
+        "description": "Building end-to-end CRM and business management applications designed to simplify workflows, manage customers, track business activities, and organize operations.",
+        "services": [
+          "Custom CRM Development",
+          "Lead Management Systems",
+          "Customer Management",
+          "Sales Pipeline Management",
+          "Task and Activity Tracking",
+          "Appointment Management",
+          "Admin and Manager Panels",
+          "Database Integration",
+          "Role-Based Permissions"
+        ],
+        "icon": "Workflow",
+        "category": "Business Applications"
+      },
+      {
+        "id": "3d-websites",
+        "title": "3D Cinematic Website Experiences",
+        "description": "Exploring immersive web experiences using 3D visuals, cinematic storytelling, scroll-controlled animations, and interactive product presentations.",
+        "services": [
+          "3D Product Websites",
+          "Luxury Villa Websites",
+          "Interactive Product Showcases",
+          "Cinematic Food Websites",
+          "3D Scroll Experiences",
+          "Frame-by-Frame Animations",
+          "Interactive Visual Storytelling",
+          "3D Scene Integration"
+        ],
+        "icon": "Box",
+        "category": "Creative Development"
+      },
+      {
+        "id": "motion-graphics",
+        "title": "Motion Graphics & Scroll Animations",
+        "description": "Creating visually engaging websites using scroll-triggered motion, animated typography, cinematic transitions, and interactive visual effects.",
+        "services": [
+          "Scroll-Triggered Animations",
+          "Text Reveal Animations",
+          "Parallax Scrolling",
+          "Horizontal Scrolling Experiences",
+          "Pinned Section Animations",
+          "Image Mask Transitions",
+          "Cinematic Section Transitions",
+          "Smooth Reverse Scrolling"
+        ],
+        "icon": "Waves",
+        "category": "Motion Design"
+      },
+      {
+        "id": "interactive-experiences",
+        "title": "Interactive Digital Experiences",
+        "description": "Building engaging interfaces that respond to cursor movement, scrolling, touch gestures, and user interactions.",
+        "services": [
+          "Interactive Cursor Effects",
+          "Mouse-Based Image Reveals",
+          "Image Comparison Effects",
+          "Interactive Navigation",
+          "Animated Project Showcases",
+          "Responsive Micro-Interactions",
+          "Interactive Landing Pages"
+        ],
+        "icon": "MousePointer2",
+        "category": "Interactive Design"
+      },
+      {
+        "id": "ai-development",
+        "title": "AI-Assisted Website & Application Development",
+        "description": "Using modern AI tools, structured prompting, and AI-assisted coding workflows to accelerate website creation, application development, visual production, and project implementation.",
+        "services": [
+          "AI-Assisted Website Development",
+          "AI-Powered UI Concepts",
+          "AI-Assisted Full Stack Development",
+          "AI API Integration",
+          "AI-Assisted Application Prototyping",
+          "AI-Generated Visual Assets",
+          "Development Workflow Optimization"
+        ],
+        "icon": "Sparkles",
+        "category": "AI-Assisted Development"
+      }
+    ],
+    "creativeCapabilities": {
+      "title": "Creative Digital Capabilities",
+      "description": "Combining development and creative technologies to build more engaging digital experiences.",
+      "categories": [
+        {
+          "name": "3D Web Experiences",
+          "technologies": [
+            "Three.js",
+            "React Three Fiber"
+          ],
+          "technique": [
+            "3D Product Visualization",
+            "Cinematic Scene Presentation",
+            "Scroll-Controlled 3D Experiences",
+            "Interactive 3D Elements"
+          ]
+        },
+        {
+          "name": "Motion & Animation",
+          "technologies": [
+            "Motion for React",
+            "GSAP",
+            "ScrollTrigger"
+          ],
+          "technique": [
+            "Scroll-Based Motion",
+            "Typography Animations",
+            "Parallax Effects",
+            "Image Reveal Animations",
+            "Pinned Scrolling Sections"
+          ]
+        },
+        {
+          "name": "Interactive Design",
+          "technologies": [
+            "React",
+            "TypeScript",
+            "CSS"
+          ],
+          "technique": [
+            "Custom Cursor Interactions",
+            "Mouse-Based Image Reveal",
+            "Interactive Navigation",
+            "Responsive Animations"
+          ]
+        }
+      ]
+    },
+    "aiToolsAndCreativeWorkflow": {
+      "title": "AI Tools & Creative Workflow",
+      "description": "Using AI-powered platforms for development assistance, creative exploration, visual asset generation, and faster project execution.",
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "category": "AI Assistant",
+          "usage": [
+            "Development Planning",
+            "Prompt Engineering",
+            "Code Assistance",
+            "Problem Solving",
+            "Technical Research"
+          ]
+        },
+        {
+          "name": "Lovable AI",
+          "category": "AI-Assisted Application Development",
+          "usage": [
+            "Application Prototyping",
+            "UI Development",
+            "Frontend Generation",
+            "Application Workflow Development"
+          ]
+        },
+        {
+          "name": "Higgsfield AI",
+          "category": "AI Visual Production",
+          "usage": [
+            "Cinematic Visual Generation",
+            "AI Video Generation",
+            "Creative Visual Exploration",
+            "Visual Storytelling"
+          ]
+        },
+        {
+          "name": "Prompt Engineering",
+          "category": "AI Workflow",
+          "usage": [
+            "Structured Prompt Creation",
+            "Development Instructions",
+            "Visual Generation Prompts",
+            "Workflow Optimization"
+          ]
+        },
+        {
+          "name": "AI Image Generation",
+          "category": "Visual Production",
+          "usage": [
+            "Creative Image Assets",
+            "Website Visuals",
+            "Concept Art",
+            "Project Mockups"
+          ]
+        },
+        {
+          "name": "AI Video Generation",
+          "category": "Motion & Video Production",
+          "usage": [
+            "Cinematic Video Concepts",
+            "Website Background Videos",
+            "Motion Visuals",
+            "Creative Video Assets"
+          ]
+        },
+        {
+          "name": "AI-Assisted Coding",
+          "category": "Software Development",
+          "usage": [
+            "Code Generation",
+            "Code Refinement",
+            "Debugging Assistance",
+            "Application Development",
+            "Development Productivity"
+          ]
+        }
+      ]
+    },
+    "personalProjects": {
+      "title": "Independent Projects & Creative Experiments",
+      "description": "A collection of personal development projects, technical experiments, creative concepts, and interactive digital experiences.",
+      "projects": [
+        {
+          "id": "project-hrms",
+          "name": "HRMS - Human Resource Management System",
+          "type": "Full Stack Personal Project",
+          "description": "A human resource management application focused on employee management, backend operations, database connectivity, and administrative workflows.",
+          "technologies": [
+            "Java",
+            "Spring Boot",
+            "React.js",
+            "MySQL",
+            "Hibernate",
+            "JPA",
+            "REST APIs"
+          ],
+          "focus": [
+            "Full Stack Development",
+            "CRUD Operations",
+            "Backend Architecture",
+            "Database Integration"
+          ],
+          "status": "Personal Development Project"
+        },
+        {
+          "id": "project-cricket",
+          "name": "Box Cricket Booking System",
+          "type": "Independent Web Application",
+          "description": "A booking platform focused on ground availability, time-slot reservations, user management, and administrative booking workflows.",
+          "technologies": [
+            "React.js",
+            "TypeScript",
+            "Vite",
+            "Supabase"
+          ],
+          "focus": [
+            "Booking Workflows",
+            "User Authentication",
+            "Database Integration",
+            "Admin Dashboard"
+          ],
+          "status": "Personal Development Project"
+        },
+        {
+          "id": "project-audio-aura",
+          "name": "Audio Aura - E-Commerce Experience",
+          "type": "Frontend Personal Project",
+          "description": "A modern audio-product shopping interface featuring product categories, product details, cart functionality, and state management.",
+          "technologies": [
+            "React.js",
+            "JavaScript",
+            "Redux",
+            "React Router",
+            "Bootstrap"
+          ],
+          "focus": [
+            "Frontend Development",
+            "E-Commerce UI",
+            "State Management",
+            "Responsive Design"
+          ],
+          "status": "Personal Development Project"
+        },
+        {
+          "id": "project-villa",
+          "name": "Immersive 3D Villa Website",
+          "type": "Creative Experiment",
+          "description": "An exploration of luxury property presentation through cinematic visuals, scroll-controlled image transitions, immersive compositions, and animated typography.",
+          "technologies": [
+            "React",
+            "Three.js",
+            "GSAP",
+            "Motion for React"
+          ],
+          "focus": [
+            "Luxury Website Design",
+            "Cinematic Visual Storytelling",
+            "Scroll-Based Animation",
+            "Interactive Presentation"
+          ],
+          "status": "Concept and Development Exploration"
+        },
+        {
+          "id": "project-food",
+          "name": "Cinematic 3D Food Experience",
+          "type": "Creative Experiment",
+          "description": "An immersive food presentation concept featuring cinematic product visuals, animated food elements, and interactive scroll-controlled storytelling.",
+          "technologies": [
+            "React",
+            "Three.js",
+            "GSAP",
+            "Motion for React"
+          ],
+          "focus": [
+            "3D Food Visualization",
+            "Cinematic Animation",
+            "Scroll-Based Storytelling",
+            "Interactive Web Design"
+          ],
+          "status": "Creative Concept and Development Exploration"
+        },
+        {
+          "id": "project-product",
+          "name": "Interactive 3D Product Showcase",
+          "type": "Creative Experiment",
+          "description": "An experimental product presentation concept exploring cinematic product views, exploded-view animation, interactive transitions, and visual storytelling.",
+          "technologies": [
+            "React",
+            "Three.js",
+            "GSAP",
+            "Motion for React"
+          ],
+          "focus": [
+            "Product Visualization",
+            "3D Animation",
+            "Interactive Product Presentation",
+            "Motion Graphics"
+          ],
+          "status": "Creative Concept and Development Exploration"
+        }
+      ]
+    },
+    "services": {
+      "title": "What I Can Build For You",
+      "subtitle": "From business websites to complete digital platforms.",
+      "pricingModel": "Custom Quotes",
+      "pricingDescription": "Every project has different requirements, functionality, design expectations, and development complexity. Project pricing is discussed individually based on scope and deliverables.",
+      "items": [
+        {
+          "id": "business-website-service",
+          "title": "Business Website Development",
+          "description": "Modern websites designed to establish a professional online presence for businesses.",
+          "deliverables": [
+            "Custom Website Design",
+            "Responsive Layout",
+            "Business Information Sections",
+            "Contact Forms",
+            "SEO-Friendly Structure"
+          ]
+        },
+        {
+          "id": "personal-brand-service",
+          "title": "Personal Brand & Portfolio Websites",
+          "description": "Distinctive digital identities for professionals, creators, freelancers, and entrepreneurs.",
+          "deliverables": [
+            "Personal Branding",
+            "Portfolio Presentation",
+            "Interactive UI",
+            "Responsive Experience"
+          ]
+        },
+        {
+          "id": "dashboard-service",
+          "title": "Custom Dashboard Development",
+          "description": "Complete dashboard solutions for business operations, data management, and administration.",
+          "deliverables": [
+            "Frontend Dashboard",
+            "Backend Integration",
+            "Database Connectivity",
+            "Authentication",
+            "Admin Management"
+          ]
+        },
+        {
+          "id": "crm-service",
+          "title": "CRM & Business Applications",
+          "description": "Custom CRM and management applications designed around specific business workflows.",
+          "deliverables": [
+            "Lead Management",
+            "Customer Management",
+            "Task Management",
+            "Role-Based Access",
+            "Business Workflows",
+            "Database Integration"
+          ]
+        },
+        {
+          "id": "3d-website-service",
+          "title": "3D & Cinematic Websites",
+          "description": "Immersive website experiences with cinematic animations, interactive 3D elements, and scroll-based storytelling.",
+          "deliverables": [
+            "3D Visual Experiences",
+            "Cinematic Animations",
+            "Scroll-Based Transitions",
+            "Interactive Presentations"
+          ]
+        },
+        {
+          "id": "motion-service",
+          "title": "Motion Graphics & Interactive Websites",
+          "description": "Engaging digital experiences with modern animation techniques and interactive user interfaces.",
+          "deliverables": [
+            "Motion Design",
+            "Animated Typography",
+            "Cursor Interactions",
+            "Parallax Scrolling",
+            "Image Reveal Effects"
+          ]
+        }
+      ],
+      "cta": {
+        "title": "Have a Project in Mind?",
+        "description": "Let's discuss your requirements and create a digital solution that fits your vision.",
+        "buttonText": "Request a Custom Quote",
+        "action": "contact"
+      }
+    },
+    "remoteWorkAndCollaboration": {
+      "title": "Remote & Collaborative Works",
+      "description": "Open to working remotely with businesses, startups, independent professionals, creators, designers, and development teams on digital projects and creative collaborations.",
+      "availability": [
+        "Remote Projects",
+        "Freelance Development",
+        "Personal Collaborations",
+        "Contract-Based Projects",
+        "Worldwide Remote Opportunities"
+      ],
+      "collaborationTypes": [
+        {
+          "title": "Business Collaboration",
+          "description": "Working with businesses to develop websites, dashboards, CRM systems, and custom digital solutions."
+        },
+        {
+          "title": "Creative Collaboration",
+          "description": "Collaborating with designers, content creators, and creative professionals on motion websites, 3D experiences, and interactive digital projects."
+        },
+        {
+          "title": "Developer Collaboration",
+          "description": "Working with frontend developers, backend developers, and independent teams on web application development."
+        },
+        {
+          "title": "Personal Brand Collaboration",
+          "description": "Helping professionals, creators, and entrepreneurs establish their digital presence through custom websites and portfolios."
+        }
+      ],
+      "workPreference": {
+        "workMode": "Remote",
+        "pricing": "Custom Quotes",
+        "projectDiscussion": "Based on project scope and requirements"
+      }
+    },
+    "projectProcess": {
+      "title": "From Concept to Creation",
+      "steps": [
+        "Understand the requirements",
+        "Define project scope and features",
+        "Prepare design and technical architecture",
+        "Build using modern technologies and AI-assisted workflows",
+        "Integrate backend, databases, and external services",
+        "Test responsiveness and functionality",
+        "Refine, optimize, and prepare delivery"
+      ]
+    },
+    "contactCTA": {
+      "title": "Let's Create Something Beyond Ordinary.",
+      "description": "Have an idea for a website, business application, 3D experience, or creative digital project? Let's connect and explore what we can build together.",
+      "primaryButton": {
+        "label": "Start a Project",
+        "action": "contact"
+      },
+      "secondaryButton": {
+        "label": "Explore My Work",
+        "action": "scroll-to-projects"
+      },
+      "availabilityText": "Open to Remote Projects & Collaborations",
+      "pricing": "Custom Quotes",
+      "email": "",
+      "linkedin": "https://www.linkedin.com/in/rajagopal-bhukya-a37b66243",
+      "github": "https://github.com/RajagopalBhukya"
+    },
+    "displaySettings": {
+      "showIndependentWorks": true,
+      "showCreativeLabs": true,
+      "showRemoteCollaborations": true,
+      "showPersonalProjects": true,
+      "showServices": true,
+      "showAIWorkflow": true,
+      "showPricing": false,
+      "showEmptyLinks": false,
+      "sectionTheme": "premium-cinematic",
+      "animationStyle": "scroll-driven",
+      "responsive": true
+    },
+    "seo": {
+      "title": "Beyond Development | Rajagopal Bhukya",
+      "description": "Explore independent software projects, AI-assisted development, 3D cinematic websites, motion graphics, interactive digital experiences, custom dashboards, and CRM development.",
+      "keywords": [
+        "Rajagopal Bhukya",
+        "Independent Developer",
+        "AI-Assisted Development",
+        "Business Website Development",
+        "Personal Brand Websites",
+        "Full Stack Development",
+        "Dashboard Development",
+        "CRM Development",
+        "3D Website Design",
+        "Motion Graphics Websites",
+        "Interactive Web Experiences",
+        "Remote Developer",
+        "Creative Web Development"
+      ]
+    }
+  }
+}
