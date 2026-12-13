@@ -12,6 +12,8 @@ const groups = [
   ["Development practices", d.skills.developmentPractices],
 ] as const;
 export default function Skills() {
+  const standalone = location.pathname === "/skills/";
+  const Heading = standalone ? "h1" : "h2";
   const section = useRef<HTMLElement>(null),
     scene = useRef<HTMLDivElement>(null);
   const preference=useReducedMotion();
@@ -42,7 +44,7 @@ export default function Skills() {
         <div className="skill-tone" />
         <div className="skills-inner">
           <div className="film-heading">
-            <h2>Skills</h2>
+            <Heading className={standalone ? "route-heading" : undefined}>Skills</Heading>
           </div>
           <div className="skill-copy">
             <motion.div
