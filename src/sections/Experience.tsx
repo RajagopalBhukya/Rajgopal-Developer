@@ -1,10 +1,12 @@
 import d from "../data/portfolio.json";
 export default function Experience() {
+  const standalone = location.pathname === "/experience/";
+  const Heading = standalone ? "h1" : "h2";
   return (
     <section id="experience" className="background">
       <div className="wrap">
         <div className="bio-row">
-          <h2>Experience.</h2>
+          <Heading className={standalone ? "route-heading" : undefined}>Experience.</Heading>
           <div>
             {d.experience.map((e) => (
               <article key={e.role}>

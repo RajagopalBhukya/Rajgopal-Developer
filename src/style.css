@@ -276,7 +276,8 @@ h1 em {
   border-radius: 50%;
   background: linear-gradient(90deg, transparent 50%, currentColor 50%);
 }
-h2 {
+:is(h2, h1.route-heading) {
+  margin: 0;
   font-size: clamp(50px, 6.4vw, 108px);
   line-height: 0.98;
   letter-spacing: -0.06em;
@@ -350,7 +351,7 @@ h3 {
   flex-direction: column;
   align-items: stretch;
 }
-.skills-inner h2 {
+.skills-inner :is(h2, h1.route-heading) {
   font-size: clamp(42px, 5.2vw, 80px);
   text-shadow: 0 2px 16px #56141970;
 }
@@ -723,7 +724,7 @@ footer {
   .skill-bg {
     object-position: center 29%;
   }
-  .skills-inner h2 {
+  .skills-inner :is(h2, h1.route-heading) {
     font-size: 38px;
   }
   .skill-copy {
@@ -774,7 +775,7 @@ footer {
   .skills-inner {
     padding-block: 10px;
   }
-  .skills-inner h2 {
+  .skills-inner :is(h2, h1.route-heading) {
     font-size: 30px;
   }
   .skill-copy {
@@ -859,4 +860,29 @@ footer {
 }
 @media (prefers-reduced-transparency: reduce) {
   header, .nav nav.open { background: var(--red); backdrop-filter: none; }
+}
+
+.about-answers {
+  margin-top: clamp(24px, 3vw, 42px);
+}
+.about .about-answers h2 {
+  margin: 24px 0 8px;
+  font-size: clamp(22px, 2.3vw, 34px);
+  letter-spacing: -0.035em;
+}
+.about .about-answers p {
+  color: #ffd7c9;
+  font-size: clamp(17px, 1.35vw, 23px);
+  line-height: 1.5;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.about-answers a,
+.project-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
