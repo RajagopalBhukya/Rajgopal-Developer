@@ -12,7 +12,7 @@ export default function Header() {
       }}
     >
       <div className="nav">
-        <a className="brand" href="/" aria-label="Rajagopal Bhukya, home">
+        <a className="brand" href="/" aria-label="Rb. — Rajagopal Bhukya, home">
           Rb<span>.</span>
         </a>
         <nav
@@ -40,7 +40,7 @@ export default function Header() {
         </a>
         <button
           className="menu"
-          aria-label="Toggle navigation"
+          aria-label={open ? "Close navigation menu" : "Menu"}
           aria-controls="main-nav"
           aria-expanded={open}
           onClick={() => setOpen(!open)}
