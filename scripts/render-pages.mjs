@@ -34,7 +34,7 @@ try {
       ),
     );
   }
-  for (const name of ["sitemap.xml", "robots.txt"]) {
+  for (const name of ["sitemap.xml", "robots.txt", "llms.txt"]) {
     const path = "dist/" + name;
     await writeFile(path, useOrigin(await readFile(path, "utf8")));
   }
