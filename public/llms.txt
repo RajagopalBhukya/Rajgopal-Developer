@@ -1,0 +1,12 @@
+# Rajagopal Bhukya — Developer Portfolio
+
+> The official portfolio of Rajagopal Bhukya, a front-end and Java full stack developer in Hyderabad, India. It describes his React, TypeScript, Spring Boot, MySQL and REST API work.
+
+## Portfolio
+
+- [Home](https://rajgopal-developer.runs-in.workers.dev/): Developer profile and featured work.
+- [About](https://rajgopal-developer.runs-in.workers.dev/about/): Professional focus and roles of interest.
+- [Software projects](https://rajgopal-developer.runs-in.workers.dev/work/): HR management portal, Box Cricket Booking and Audio Aura storefront, with public source links where available.
+- [Skills](https://rajgopal-developer.runs-in.workers.dev/skills/): Front-end, back-end, database and developer tooling.
+- [Experience and education](https://rajgopal-developer.runs-in.workers.dev/experience/): Software internship and education.
+- [Beyond Development](https://rajgopal-developer.runs-in.workers.dev/beyond-development/): Experiments in web design and interactive experiences.
