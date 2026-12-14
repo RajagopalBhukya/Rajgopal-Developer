@@ -358,8 +358,8 @@
         {
           "id": "project-cricket",
           "name": "Box Cricket Booking System",
-          "type": "Independent Web Application",
-          "description": "A booking platform focused on ground availability, time-slot reservations, user management, and administrative booking workflows.",
+          "type": "Team Web Application · GoLive Games Internship",
+          "description": "I worked on React and TypeScript booking screens for checking ground availability and reserving time slots, and verified Supabase API responses in Postman.",
           "technologies": [
             "React.js",
             "TypeScript",
@@ -368,28 +368,28 @@
           ],
           "focus": [
             "Booking Workflows",
-            "User Authentication",
-            "Database Integration",
-            "Admin Dashboard"
+            "Responsive Interface",
+            "API Integration",
+            "API Testing"
           ],
-          "status": "Personal Development Project"
+          "status": "Internship Team Project"
         },
         {
           "id": "project-audio-aura",
           "name": "Audio Aura - E-Commerce Experience",
           "type": "Frontend Personal Project",
-          "description": "A modern audio-product shopping interface featuring product categories, product details, cart functionality, and state management.",
+          "description": "I built responsive product listing and detail views in React and Bootstrap, fixed image paths, and configured Vite for root and subpath builds.",
           "technologies": [
             "React.js",
             "JavaScript",
-            "Redux",
             "React Router",
-            "Bootstrap"
+            "Bootstrap",
+            "Vite"
           ],
           "focus": [
             "Frontend Development",
             "E-Commerce UI",
-            "State Management",
+            "Product Browsing",
             "Responsive Design"
           ],
           "status": "Personal Development Project"
