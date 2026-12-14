@@ -218,7 +218,7 @@
       "id": 2,
       "name": "Box Cricket Booking System",
       "category": "Web Application",
-      "description": "A responsive online box cricket booking application designed to simplify ground availability checking, slot booking, and booking management.",
+      "description": "During my GoLive Games internship, I worked on a team application for checking ground availability and reserving cricket time slots. I built React and TypeScript booking views and checked Supabase API responses in Postman.",
       "technologies": [
         "React.js",
         "TypeScript",
@@ -228,12 +228,11 @@
         "CSS"
       ],
       "features": [
-        "User Authentication",
+        "Ground Availability",
         "Cricket Slot Booking",
-        "Real-Time Slot Availability",
         "Booking Management",
-        "Admin Dashboard",
-        "Booking Cancellation"
+        "Supabase API Integration",
+        "API Checks in Postman"
       ],
       "github": "",
       "liveDemo": "",
@@ -243,22 +242,21 @@
       "id": 3,
       "name": "Audio Aura - E-Commerce Website",
       "category": "Frontend Development",
-      "description": "A modern e-commerce frontend application focused on audio products, featuring product categories, product details, and shopping cart functionality.",
+      "description": "A responsive audio-product storefront built in React and Bootstrap, with product listings and detail views. I fixed image loading paths and configured separate root and subpath builds in Vite.",
       "technologies": [
         "React.js",
         "JavaScript",
-        "Redux",
         "React Router",
         "Bootstrap",
-        "CSS"
+        "CSS",
+        "Vite"
       ],
       "features": [
         "Product Listing",
         "Product Categories",
         "Product Details",
-        "Shopping Cart",
-        "Redux State Management",
-        "Responsive User Interface"
+        "Responsive User Interface",
+        "Root and Subpath Builds"
       ],
       "github": "",
       "liveDemo": "",
